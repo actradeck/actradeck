@@ -18,6 +18,15 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
   row's `session_id`, `event_type` and the validation reason. Line breaks and other control
   characters in those values (including U+2028 and U+2029) are now replaced with `?`, and
   each value is capped at 200 characters. Found by CodeQL (`js/log-injection`).
+- **Dependency updates for one critical and two high advisories.** `ws`
+  8.21.0 → 8.23.1 in the backend, sidecar and web UI (high: memory exhaustion through
+  unbounded automatic pong responses; the backend's WebSocket endpoints are loopback and
+  token-gated by default), plus a `pnpm.overrides` window `>=8.23.0 <9` for the copy pinned
+  by development tooling. `cross-spawn` window `>=7.1.0 <8` through `pnpm.overrides`
+  (one critical and one high advisory, both Windows-only, reached only through ESLint in
+  development). `pnpm audit --audit-level=high` passes; three moderate advisories remain
+  with no fix inside the major versions the depending packages accept (`glob` through
+  `node-pg-migrate`, two `minimatch` advisories through development tooling).
 
 ## [0.9.2] - 2026-11-21
 

@@ -198,7 +198,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | color-name | 1.1.4 |
 | MIT | convert-source-map | 2.0.0 |
 | MIT | cookie | 1.1.1 |
-| MIT | cross-spawn | 7.0.6 |
+| MIT | cross-spawn | 7.1.2 |
 | MIT | css-tree | 3.2.1 |
 | MIT | cssstyle | 5.3.7 |
 | MIT | csstype | 3.2.3 |
@@ -378,7 +378,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | why-is-node-running | 2.3.0 |
 | MIT | word-wrap | 1.2.5 |
 | MIT | wrap-ansi | 7.0.0 |
-| MIT | ws | 8.21.0 |
+| MIT | ws | 8.23.1 |
 | MIT | xmlchars | 2.2.0 |
 | MIT | xtend | 4.0.2 |
 | MIT | yargs | 17.7.2 |
