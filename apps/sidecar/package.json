@@ -28,7 +28,7 @@
     "chokidar": "5.0.0",
     "node-pty": "1.1.0",
     "pidusage": "4.0.1",
-    "ws": "8.21.0"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "@actradeck/backend": "workspace:*",
