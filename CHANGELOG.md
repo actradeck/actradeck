@@ -11,6 +11,8 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 ## [Unreleased]
 
+## [0.9.3] - 2026-12-04
+
 ### Security
 
 - **The backend's skipped-row warning can no longer be split into forged log lines.** When
@@ -18,6 +20,11 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
   row's `session_id`, `event_type` and the validation reason. Line breaks and other control
   characters in those values (including U+2028 and U+2029) are now replaced with `?`, and
   each value is capped at 200 characters. Found by CodeQL (`js/log-injection`).
+
+### Changed
+
+- **Docker image base refreshed** to the current `node:22.23.5-bookworm-slim` digest
+  (`sha256:be979e55…`); the Node.js version is unchanged.
 
 ## [0.9.2] - 2026-11-21
 
@@ -1346,7 +1353,8 @@ relays.
   pid (hardlink from a pid-bearing temp), structurally removing the window. Pinned by a
   real multi-process invariant test (`INV-FILELOCK-NO-EMPTY-WINDOW`).
 
-[Unreleased]: https://github.com/actradeck/actradeck/compare/v0.9.2...HEAD
+[Unreleased]: https://github.com/actradeck/actradeck/compare/v0.9.3...HEAD
+[0.9.3]: https://github.com/actradeck/actradeck/releases/tag/v0.9.3
 [0.9.2]: https://github.com/actradeck/actradeck/releases/tag/v0.9.2
 [0.9.1]: https://github.com/actradeck/actradeck/releases/tag/v0.9.1
 [0.9.0]: https://github.com/actradeck/actradeck/releases/tag/v0.9.0
