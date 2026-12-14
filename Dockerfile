@@ -20,7 +20,7 @@
 # ---------------------------------------------------------------------------
 # Stage 1 — builder: install the workspace and build shared dist + webui .next
 # ---------------------------------------------------------------------------
-FROM node:22.23.5-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb AS builder
+FROM node:22.24.0-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 AS builder
 
 ENV CI=true
 
@@ -48,7 +48,7 @@ RUN pnpm run build
 # ---------------------------------------------------------------------------
 # Stage 2 — runtime: non-root, minimal, embedded-DB cockpit
 # ---------------------------------------------------------------------------
-FROM node:22.23.5-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb AS runtime
+FROM node:22.24.0-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 AS runtime
 
 # NODE_ENV=production: webui serves the prebuilt .next; backend picks the embedded DB
 # path when DATABASE_URL is unset (default here). Secrets are NEVER baked in — the
