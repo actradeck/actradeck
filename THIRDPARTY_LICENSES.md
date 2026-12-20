@@ -132,7 +132,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | @poppinss/colors | 4.1.6 |
 | MIT | @poppinss/dumper | 0.6.5 |
 | MIT | @poppinss/exception | 1.2.3 |
-| MIT | @rolldown/binding-linux-x64-gnu | 1.1.5 |
+| MIT | @rolldown/binding-linux-x64-gnu | 1.1.8 |
 | MIT | @rolldown/pluginutils | 1.0.1 |
 | MIT | @sindresorhus/is | 7.2.0 |
 | MIT | @standard-schema/spec | 1.1.0 |
@@ -328,7 +328,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | ret | 0.5.0 |
 | MIT | reusify | 1.1.0 |
 | MIT | rfdc | 1.4.1 |
-| MIT | rolldown | 1.1.5 |
+| MIT | rolldown | 1.1.8 |
 | MIT | safe-buffer | 5.2.1 |
 | MIT | safe-regex2 | 5.1.1 |
 | MIT | safe-stable-stringify | 2.5.0 |
@@ -370,7 +370,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | unenv | 2.0.0-rc.24 |
 | MIT | util-deprecate | 1.0.2 |
 | MIT | uuid | 11.1.1 |
-| MIT | vite | 8.1.6 |
+| MIT | vite | 8.1.7 |
 | MIT | vitest | 4.1.12 |
 | MIT | w3c-xmlserializer | 5.0.0 |
 | MIT | whatwg-mimetype | 4.0.0, 5.0.0 |
