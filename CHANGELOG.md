@@ -11,6 +11,18 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 ## [Unreleased]
 
+### Security
+
+- **Test tooling: `vite` 8.1.6 → 8.1.7** (critical: GHSA-p4f5-76q4-ffq7, code execution
+  through a network-exposed Vite dev server). `vite` is only pulled in as a peer of
+  `vitest` for the test suites; ActraDeck does not run a Vite dev server and `vite` is not
+  part of the npm package or the Docker image. The pnpm override now requires `>=8.1.7 <8.2`.
+
+### Changed
+
+- **Docker base image: `node:22.23.5-bookworm-slim` → `node:22.24.0-bookworm-slim`**,
+  pinned by digest (`sha256:c88745c2…`).
+
 ## [0.9.3] - 2026-12-04
 
 ### Security
