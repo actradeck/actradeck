@@ -17,8 +17,10 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 - **Test tooling: `vite` 8.1.6 → 8.1.7** (critical: GHSA-p4f5-76q4-ffq7, code execution
   through a network-exposed Vite dev server). `vite` is only pulled in as a peer of
-  `vitest` for the test suites; ActraDeck does not run a Vite dev server and `vite` is not
-  part of the npm package or the Docker image. The pnpm override now requires `>=8.1.7 <8.2`.
+  `vitest` for the test suites, and ActraDeck never starts a Vite dev server. `vite` is not a
+  dependency of the npm package. The Docker image does carry the workspace's
+  `node_modules`, including `vite` 8.1.7 (8.1.6 in 0.9.3 and earlier images), but nothing
+  in the image runs it. The pnpm override now requires `>=8.1.7 <8.2`.
 
 ### Changed
 
