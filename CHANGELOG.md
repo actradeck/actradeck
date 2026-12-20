@@ -11,6 +11,8 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 ## [Unreleased]
 
+## [0.9.4] - 2026-12-20
+
 ### Security
 
 - **Test tooling: `vite` 8.1.6 → 8.1.7** (critical: GHSA-p4f5-76q4-ffq7, code execution
@@ -1374,7 +1376,8 @@ relays.
   pid (hardlink from a pid-bearing temp), structurally removing the window. Pinned by a
   real multi-process invariant test (`INV-FILELOCK-NO-EMPTY-WINDOW`).
 
-[Unreleased]: https://github.com/actradeck/actradeck/compare/v0.9.3...HEAD
+[Unreleased]: https://github.com/actradeck/actradeck/compare/v0.9.4...HEAD
+[0.9.4]: https://github.com/actradeck/actradeck/releases/tag/v0.9.4
 [0.9.3]: https://github.com/actradeck/actradeck/releases/tag/v0.9.3
 [0.9.2]: https://github.com/actradeck/actradeck/releases/tag/v0.9.2
 [0.9.1]: https://github.com/actradeck/actradeck/releases/tag/v0.9.1
