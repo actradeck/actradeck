@@ -11,6 +11,14 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 ## [Unreleased]
 
+### Changed
+
+- **The Docker image ships production dependencies only.** The build now reinstalls
+  `node_modules` with `pnpm install --prod` before the runtime stage copies it, so test
+  runners, linters, type checkers and bundler tooling (`vitest`, `eslint`, `typescript`,
+  `jsdom`, `vite`) are no longer in the image. In a local build the image went from 1.28 GB
+  to 745 MB and `node_modules/.pnpm` from 412 to 190 packages.
+
 ## [0.9.4] - 2026-12-20
 
 ### Security

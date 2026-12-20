@@ -45,6 +45,15 @@ RUN pnpm install --frozen-lockfile --ignore-scripts
 # is built too but is not copied into the runtime stage below.
 RUN pnpm run build
 
+# Drop devDependencies (test runners, linters, type checkers, bundler tooling such as vite)
+# before node_modules is copied into the runtime stage. The cockpit runs on production
+# dependencies only: tsx, next, the workspace packages' dist and the embedded DB. Same
+# lockfile, no network (the store already holds every package), no lifecycle scripts.
+# node_modules is removed first because `pnpm install --prod` on an existing tree only
+# unlinks devDependencies and leaves their copies in node_modules/.pnpm.
+RUN rm -rf node_modules apps/*/node_modules packages/*/node_modules db/node_modules \
+    && pnpm install --frozen-lockfile --ignore-scripts --prod --offline
+
 # ---------------------------------------------------------------------------
 # Stage 2 — runtime: non-root, minimal, embedded-DB cockpit
 # ---------------------------------------------------------------------------
