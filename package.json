@@ -34,7 +34,7 @@
     "eslint-config-prettier": "10.1.8",
     "prettier": "3.8.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.60.1",
+    "typescript-eslint": "8.77.0",
     "vitest": "4.1.12"
   },
   "pnpm": {
@@ -55,7 +55,9 @@
       "source-map-js@<1.2.2": ">=1.2.2 <2",
       "cross-spawn@>=7.0.0 <7.1.0": ">=7.1.0 <8",
       "ws@>=8.0.0 <8.23.0": ">=8.23.0 <9",
-      "vite": ">=8.1.7 <8.2"
+      "vite": ">=8.1.7 <8.2",
+      "parse5@>=7.0.0 <8.1.1": ">=8.1.1 <9",
+      "semver@>=7.0.0 <7.8.6": ">=7.8.6 <8"
     },
     "patchedDependencies": {
       "minimatch@3.1.5": "patches/minimatch@3.1.5.patch"

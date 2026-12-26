@@ -17,11 +17,11 @@ import { runner } from "node-pg-migrate";
 
 const PKG_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
-// node-pg-migrate は migration ファイルを Node native `import()` で読むため、`.ts` は tsx 登録済み
-// ランタイム (backend の `--import tsx`) でしか解決できない (vitest / plain node では
-// "Unknown file extension .ts")。よって programmatic runner は**コンパイル済み `.js`**
-// (dist/migrations) を参照し、ランタイム非依存にする (CLI `pnpm db:migrate` は従来どおり
-// db/migrations の `.ts` + tsx を使う。両者は同一ソースからのコンパイルで常に同期)。
+// programmatic runner は**コンパイル済み `.js`** (dist/migrations) を参照する。node-pg-migrate 9 は
+// migration を jiti で読み、ESM の `.js` は変換せず native import するが、`.ts` は変換結果を
+// `node_modules/.cache/jiti` か `<tmpdir>/jiti` に書いて次回そこから実行する。共有 tmpdir のコードを
+// 実行しないよう、CLI (`pnpm db:migrate`・db/migrations の `.ts` を使う) は package.json の scripts で
+// `JITI_FS_CACHE=false` を渡す。両者は同一ソースからのコンパイルで常に同期。
 //
 // `<pkg>/dist/migrations` は src/migrate.ts (vitest 経路) からも dist/migrate.js (production の
 // package main 経路) からも同一に解決する (どちらも <pkg> 直下1階層ゆえ)。

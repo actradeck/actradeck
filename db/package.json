@@ -14,17 +14,17 @@
   },
   "scripts": {
     "build": "tsc -b tsconfig.build.json && node -e \"require('fs').rmSync('dist/migrations',{recursive:true,force:true})\" && tsc -p tsconfig.migrations.json",
-    "migrate": "node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations",
-    "migrate:up": "node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations up",
-    "migrate:down": "node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations down 1",
+    "migrate": "JITI_FS_CACHE=false node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations",
+    "migrate:up": "JITI_FS_CACHE=false node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations up",
+    "migrate:down": "JITI_FS_CACHE=false node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations down 1",
     "migrate:redo": "pnpm run migrate:down && pnpm run migrate:up",
-    "migrate:create": "node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations create",
+    "migrate:create": "JITI_FS_CACHE=false node --env-file-if-exists=../.env --import tsx ./node_modules/node-pg-migrate/bin/node-pg-migrate.js -j ts -m migrations create",
     "type-check": "tsc --noEmit",
     "test": "vitest run"
   },
   "dependencies": {
     "@actradeck/event-model": "workspace:*",
-    "node-pg-migrate": "8.0.4",
+    "node-pg-migrate": "9.0.1",
     "pg": "8.21.0"
   },
   "devDependencies": {

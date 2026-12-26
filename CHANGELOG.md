@@ -11,6 +11,16 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 ## [Unreleased]
 
+### Security
+
+- **Dependency updates that clear every open `pnpm audit` finding.** `semver` → 7.8.6
+  (GHSA-rfgr-cjwv-66j6), `node-pg-migrate` 8.0.4 → 9.0.1, which brings `glob` 14
+  (GHSA-3g3m-2fjr-6pw4) and `minimatch` 11 (GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249), and, for
+  development only, `parse5` → 8.1.1 (GHSA-wp8c-jm64-5g84) and `typescript-eslint` → 8.77.0.
+  Databases migrated by earlier versions need no action. `node-pg-migrate` 9 loads `.ts`
+  migrations through `jiti`; the `migrate*` scripts turn off its on-disk transform cache, which
+  could otherwise live in the shared temp directory.
+
 ### Changed
 
 - **The Docker image ships production dependencies only.** The build now reinstalls
