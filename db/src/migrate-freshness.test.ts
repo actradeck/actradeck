@@ -5,6 +5,8 @@
  * db を rebuild せず backend を起動すると stale dist で schema drift が silent に起きる。この鮮度
  * 検証が fail-loud に働くことを固定する (throw を消すと missing ケースが緑化して赤くなる)。
  */
+import { readFileSync } from "node:fs";
+
 import { describe, expect, it } from "vitest";
 
 import { assertMigrationsFresh } from "./migrate.js";
@@ -29,5 +31,16 @@ describe("INV-DB-MIGRATION-FRESH: assertMigrationsFresh", () => {
 
   it("src 空 (dist-only 配布) は比較対象なしで通る", () => {
     expect(() => assertMigrationsFresh([], ["a", "b"])).not.toThrow();
+  });
+});
+
+describe("migration CLI は jiti の変換キャッシュを使わない", () => {
+  it("node-pg-migrate を起動する script はすべて JITI_FS_CACHE=false を渡す", () => {
+    const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")) as {
+      scripts: Record<string, string>;
+    };
+    const cli = Object.values(pkg.scripts).filter((s) => s.includes("bin/node-pg-migrate.js"));
+    expect(cli.length).toBeGreaterThan(0);
+    for (const s of cli) expect(s).toMatch(/^JITI_FS_CACHE=false node /);
   });
 });

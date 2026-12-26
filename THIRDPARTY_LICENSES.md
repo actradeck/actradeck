@@ -36,7 +36,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | Apache-2.0 | typescript | 6.0.3 |
 | Apache-2.0 | workerd | 1.20260811.1, 1.20260815.1 |
 | Apache-2.0 | xml-name-validator | 5.0.0 |
-| BSD-2-Clause | entities | 6.0.1, 8.0.0 |
+| BSD-2-Clause | entities | 9.0.0 |
 | BSD-2-Clause | eslint-scope | 8.4.0 |
 | BSD-2-Clause | espree | 10.4.0 |
 | BSD-2-Clause | esrecurse | 4.3.0 |
@@ -54,22 +54,19 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | BSD-3-Clause | secure-json-parse | 4.1.0 |
 | BSD-3-Clause | source-map-js | 1.2.2 |
 | BSD-3-Clause | tough-cookie | 6.0.1 |
-| BlueOak-1.0.0 | @isaacs/cliui | 9.0.0 |
-| BlueOak-1.0.0 | glob | 11.1.0 |
-| BlueOak-1.0.0 | jackspeak | 4.2.3 |
+| BlueOak-1.0.0 | @isaacs/nonrecursive-glob-match | 1.1.13 |
+| BlueOak-1.0.0 | glob | 14.0.9 |
 | BlueOak-1.0.0 | lru-cache | 11.5.1 |
-| BlueOak-1.0.0 | minimatch | 10.2.5 |
+| BlueOak-1.0.0 | minimatch | 11.0.27 |
 | BlueOak-1.0.0 | minipass | 7.1.3 |
-| BlueOak-1.0.0 | package-json-from-dist | 1.0.1 |
-| BlueOak-1.0.0 | path-scurry | 2.0.2 |
+| BlueOak-1.0.0 | path-scurry | 3.0.3 |
 | CC-BY-4.0 | caniuse-lite | 1.0.30001793 |
 | CC0-1.0 | @speed-highlight/core | 1.2.24 |
 | CC0-1.0 | mdn-data | 2.27.1 |
 | ISC | chownr | 1.1.4 |
-| ISC | cliui | 8.0.1 |
+| ISC | cliui | 9.0.1 |
 | ISC | fastq | 1.20.1 |
 | ISC | flatted | 3.4.2 |
-| ISC | foreground-child | 3.3.1 |
 | ISC | get-caller-file | 2.0.5 |
 | ISC | glob-parent | 6.0.2 |
 | ISC | inherits | 2.0.4 |
@@ -80,14 +77,13 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | ISC | pg-int8 | 1.0.1 |
 | ISC | picocolors | 1.1.1 |
 | ISC | saxes | 6.0.0 |
-| ISC | semver | 7.8.1, 7.8.5 |
+| ISC | semver | 7.8.6 |
 | ISC | siginfo | 2.0.0 |
-| ISC | signal-exit | 4.1.0 |
 | ISC | split2 | 4.2.0 |
 | ISC | which | 2.0.2 |
 | ISC | wrappy | 1.0.2 |
 | ISC | y18n | 5.0.8 |
-| ISC | yargs-parser | 21.1.1 |
+| ISC | yargs-parser | 22.0.1 |
 | LGPL-3.0-or-later | @img/sharp-libvips-linux-x64 | 1.3.4 |
 | MIT | @acemir/cssom | 0.9.31 |
 | MIT | @asamuzakjp/css-color | 4.1.2 |
@@ -149,16 +145,16 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | @types/react-dom | 19.2.3 |
 | MIT | @types/tough-cookie | 4.0.5 |
 | MIT | @types/ws | 8.18.1 |
-| MIT | @typescript-eslint/eslint-plugin | 8.60.1 |
-| MIT | @typescript-eslint/parser | 8.60.1 |
-| MIT | @typescript-eslint/project-service | 8.60.1 |
-| MIT | @typescript-eslint/scope-manager | 8.60.1 |
-| MIT | @typescript-eslint/tsconfig-utils | 8.60.1 |
-| MIT | @typescript-eslint/type-utils | 8.60.1 |
-| MIT | @typescript-eslint/types | 8.60.1 |
-| MIT | @typescript-eslint/typescript-estree | 8.60.1 |
-| MIT | @typescript-eslint/utils | 8.60.1 |
-| MIT | @typescript-eslint/visitor-keys | 8.60.1 |
+| MIT | @typescript-eslint/eslint-plugin | 8.77.0 |
+| MIT | @typescript-eslint/parser | 8.77.0 |
+| MIT | @typescript-eslint/project-service | 8.77.0 |
+| MIT | @typescript-eslint/scope-manager | 8.77.0 |
+| MIT | @typescript-eslint/tsconfig-utils | 8.77.0 |
+| MIT | @typescript-eslint/type-utils | 8.77.0 |
+| MIT | @typescript-eslint/types | 8.77.0 |
+| MIT | @typescript-eslint/typescript-estree | 8.77.0 |
+| MIT | @typescript-eslint/utils | 8.77.0 |
+| MIT | @typescript-eslint/visitor-keys | 8.77.0 |
 | MIT | @vitest/coverage-v8 | 4.1.12 |
 | MIT | @vitest/expect | 4.1.12 |
 | MIT | @vitest/mocker | 4.1.12 |
@@ -173,8 +169,8 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | agent-base | 7.1.4 |
 | MIT | ajv | 6.15.0, 8.20.0 |
 | MIT | ajv-formats | 3.0.1 |
-| MIT | ansi-regex | 5.0.1 |
-| MIT | ansi-styles | 4.3.0 |
+| MIT | ansi-regex | 6.6.0 |
+| MIT | ansi-styles | 4.3.0, 6.2.3 |
 | MIT | assertion-error | 2.0.1 |
 | MIT | ast-v8-to-istanbul | 1.0.3 |
 | MIT | atomic-sleep | 1.0.0 |
@@ -186,7 +182,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | bindings | 1.5.0 |
 | MIT | bl | 4.1.0 |
 | MIT | blake3-wasm | 2.1.5 |
-| MIT | brace-expansion | 5.0.12 |
+| MIT | brace-expansion | 5.0.12, 5.1.6 |
 | MIT | buffer | 5.7.1 |
 | MIT | callsites | 3.1.0 |
 | MIT | chai | 6.2.2 |
@@ -210,7 +206,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | deep-is | 0.1.4 |
 | MIT | dequal | 2.0.3 |
 | MIT | duplexify | 4.1.3 |
-| MIT | emoji-regex | 8.0.0 |
+| MIT | emoji-regex | 10.6.0 |
 | MIT | end-of-stream | 1.4.5 |
 | MIT | error-stack-parser-es | 1.0.5 |
 | MIT | es-module-lexer | 2.1.0 |
@@ -236,6 +232,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | find-up | 5.0.0 |
 | MIT | flat-cache | 4.0.1 |
 | MIT | fs-constants | 1.0.0 |
+| MIT | get-east-asian-width | 1.7.0 |
 | MIT | github-from-package | 0.0.0 |
 | MIT | globals | 14.0.0 |
 | MIT | has-flag | 4.0.0 |
@@ -250,9 +247,9 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | ip-address | 10.7.5 |
 | MIT | ipaddr.js | 2.4.0 |
 | MIT | is-extglob | 2.1.1 |
-| MIT | is-fullwidth-code-point | 3.0.0 |
 | MIT | is-glob | 4.0.3 |
 | MIT | is-potential-custom-element-name | 1.0.1 |
+| MIT | jiti | 2.7.0 |
 | MIT | js-tokens | 10.0.0 |
 | MIT | js-yaml | 4.3.2 |
 | MIT | jsdom | 27.4.0 |
@@ -279,7 +276,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | next | 16.4.5 |
 | MIT | node-abi | 3.92.0 |
 | MIT | node-addon-api | 7.1.1 |
-| MIT | node-pg-migrate | 8.0.4 |
+| MIT | node-pg-migrate | 9.0.1 |
 | MIT | node-pty | 1.1.0 |
 | MIT | obug | 2.1.1 |
 | MIT | on-exit-leak-free | 2.1.2 |
@@ -287,7 +284,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | p-limit | 3.1.0 |
 | MIT | p-locate | 5.0.0 |
 | MIT | parent-module | 1.0.1 |
-| MIT | parse5 | 7.3.0, 8.0.1 |
+| MIT | parse5 | 8.1.1 |
 | MIT | path-exists | 4.0.0 |
 | MIT | path-key | 3.1.1 |
 | MIT | path-to-regexp | 6.3.0 |
@@ -322,7 +319,6 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | readable-stream | 3.6.2 |
 | MIT | readdirp | 5.0.0 |
 | MIT | real-require | 0.2.0, 1.0.0 |
-| MIT | require-directory | 2.1.1 |
 | MIT | require-from-string | 2.0.2 |
 | MIT | resolve-from | 4.0.0 |
 | MIT | ret | 0.5.0 |
@@ -343,9 +339,9 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | stackback | 0.0.2 |
 | MIT | std-env | 4.1.0 |
 | MIT | stream-shift | 1.0.3 |
-| MIT | string-width | 4.2.3 |
+| MIT | string-width | 7.2.0 |
 | MIT | string_decoder | 1.3.0 |
-| MIT | strip-ansi | 6.0.1 |
+| MIT | strip-ansi | 7.2.0 |
 | MIT | strip-json-comments | 2.0.1, 3.1.1 |
 | MIT | styled-jsx | 5.1.6 |
 | MIT | supports-color | 7.2.0, 10.2.2 |
@@ -364,7 +360,7 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | ts-api-utils | 2.5.0 |
 | MIT | tsx | 4.22.4 |
 | MIT | type-check | 0.4.0 |
-| MIT | typescript-eslint | 8.60.1 |
+| MIT | typescript-eslint | 8.77.0 |
 | MIT | undici | 7.30.1 |
 | MIT | undici-types | 7.24.6 |
 | MIT | unenv | 2.0.0-rc.24 |
@@ -377,11 +373,11 @@ the CycloneDX SBOM attached to each release (`scripts/lib/sbom.sh`).
 | MIT | whatwg-url | 15.1.0 |
 | MIT | why-is-node-running | 2.3.0 |
 | MIT | word-wrap | 1.2.5 |
-| MIT | wrap-ansi | 7.0.0 |
+| MIT | wrap-ansi | 9.0.2 |
 | MIT | ws | 8.23.1 |
 | MIT | xmlchars | 2.2.0 |
 | MIT | xtend | 4.0.2 |
-| MIT | yargs | 17.7.2 |
+| MIT | yargs | 18.0.0 |
 | MIT | yocto-queue | 0.1.0 |
 | MIT | youch | 4.1.0-beta.10 |
 | MIT | youch-core | 0.3.3 |
