@@ -11,6 +11,8 @@ version bumps may include breaking changes (SemVer §4). The version is applied 
 
 ## [Unreleased]
 
+## [0.9.5] - 2026-12-26
+
 ### Security
 
 - **Dependency updates that clear every open `pnpm audit` finding.** `semver` → 7.8.6
@@ -1396,7 +1398,8 @@ relays.
   pid (hardlink from a pid-bearing temp), structurally removing the window. Pinned by a
   real multi-process invariant test (`INV-FILELOCK-NO-EMPTY-WINDOW`).
 
-[Unreleased]: https://github.com/actradeck/actradeck/compare/v0.9.4...HEAD
+[Unreleased]: https://github.com/actradeck/actradeck/compare/v0.9.5...HEAD
+[0.9.5]: https://github.com/actradeck/actradeck/releases/tag/v0.9.5
 [0.9.4]: https://github.com/actradeck/actradeck/releases/tag/v0.9.4
 [0.9.3]: https://github.com/actradeck/actradeck/releases/tag/v0.9.3
 [0.9.2]: https://github.com/actradeck/actradeck/releases/tag/v0.9.2
